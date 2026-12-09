@@ -21,7 +21,7 @@ The following figures show the thesis evaluation results. Classification accurac
 Maximum tree depth is 18. TCAM reduction is relative to the single-task trees at that depth. Best-case and Worst-case are the highest- and lowest-accuracy configurations among the 877 evaluated configurations whose trained-tree TCAM usage fits each budget.
 
 <p align="center">
-  <img src="figures/tcam_budget.png" alt="Classification accuracy and TCAM reduction by TCAM budget" width="850">
+  <a href="figures/performance_under_tcam_budget.svg"><img src="figures/performance_under_tcam_budget.svg" alt="Classification accuracy and TCAM reduction by TCAM budget" width="850"></a>
 </p>
 
 At a 10% TCAM budget, COMPACT achieves 87.08% classification accuracy, compared with 87.11% for single-task trees, and reduces TCAM usage by 40%. At 5%, only the all-task configuration fits the budget, so all three methods select the same configuration.
@@ -31,7 +31,7 @@ At a 10% TCAM budget, COMPACT achieves 87.08% classification accuracy, compared 
 COMPACT's TCAM budget is fixed at 10%. The same maximum depth is used for COMPACT and the two baselines at each depth.
 
 <p align="center">
-  <img src="figures/maximum_tree_depth.png" alt="Classification accuracy and TCAM usage by maximum tree depth" width="850">
+  <a href="figures/maximum_tree_depth.svg"><img src="figures/maximum_tree_depth.svg" alt="Classification accuracy and TCAM usage by maximum tree depth" width="850"></a>
 </p>
 
 ### Model Construction Time
@@ -39,7 +39,7 @@ COMPACT's TCAM budget is fixed at 10%. The same maximum depth is used for COMPAC
 The table reports recorded controller-side component timings. At a 10% budget, the reported total is 6.328 s for COMPACT and 81.193 s for exhaustive search, a reduction of 92.21%. These totals combine recorded serial component measurements; they are not the elapsed time of the BMv2 example below. Execution times vary by machine.
 
 <p align="center">
-  <img src="figures/model_construction_time.png" alt="Controller-side model construction time" width="1000">
+  <a href="figures/model_construction_time.svg"><img src="figures/model_construction_time.svg" alt="Controller-side model construction time" width="1000"></a>
 </p>
 
 ## Repository Structure
