@@ -7,7 +7,7 @@ COMPACT selects which classification tasks share a decision tree under a TCAM bu
 A task cluster contains one or more tasks that use the same tree. A set of task clusters covers all tasks, with each task in exactly one cluster.
 
 <p align="center">
-  <img src="figures/system_model.png" alt="COMPACT system model" width="850">
+  <a href="figures/system_model.png"><img src="figures/system_model.png" alt="COMPACT system model" width="850"></a>
 </p>
 
 This repository provides controller-side task clustering and a BMv2 packet inference example for seven traffic classification tasks. The prepared P4 programs use the v1model architecture.
