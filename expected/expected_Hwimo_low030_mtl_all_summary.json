@@ -1,0 +1,42 @@
+{
+  "program": "Hwimo_low030_mtl_all",
+  "n_test": 20336,
+  "accuracy": {
+    "task1": {
+      "correct": 19834,
+      "total": 20336,
+      "accuracy": 0.9753147128245476
+    },
+    "task2": {
+      "correct": 20067,
+      "total": 20336,
+      "accuracy": 0.9867722265932337
+    },
+    "task3": {
+      "correct": 14945,
+      "total": 20336,
+      "accuracy": 0.7349036191974823
+    },
+    "task4": {
+      "correct": 14085,
+      "total": 20336,
+      "accuracy": 0.6926140833988985
+    },
+    "task5": {
+      "correct": 16828,
+      "total": 20336,
+      "accuracy": 0.8274980330448466
+    },
+    "task6": {
+      "correct": 16718,
+      "total": 20336,
+      "accuracy": 0.8220889063729347
+    },
+    "task7": {
+      "correct": 16883,
+      "total": 20336,
+      "accuracy": 0.8302025963808025
+    }
+  },
+  "macro_accuracy": 0.8384848825446779
+}

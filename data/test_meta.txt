@@ -1,0 +1,5 @@
+test_ratio=0.341770024537
+n_total=59502
+start_idx=39166
+n_test=20336
+split_mode=fixed_train_then_test

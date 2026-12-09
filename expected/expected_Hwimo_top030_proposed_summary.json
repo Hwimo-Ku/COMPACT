@@ -1,0 +1,42 @@
+{
+  "program": "Hwimo_top030_proposed",
+  "n_test": 20336,
+  "accuracy": {
+    "task1": {
+      "correct": 20131,
+      "total": 20336,
+      "accuracy": 0.9899193548387096
+    },
+    "task2": {
+      "correct": 20180,
+      "total": 20336,
+      "accuracy": 0.9923288749016522
+    },
+    "task3": {
+      "correct": 16278,
+      "total": 20336,
+      "accuracy": 0.8004523996852871
+    },
+    "task4": {
+      "correct": 16373,
+      "total": 20336,
+      "accuracy": 0.8051239181746657
+    },
+    "task5": {
+      "correct": 17169,
+      "total": 20336,
+      "accuracy": 0.8442663257277734
+    },
+    "task6": {
+      "correct": 17182,
+      "total": 20336,
+      "accuracy": 0.8449055861526357
+    },
+    "task7": {
+      "correct": 16650,
+      "total": 20336,
+      "accuracy": 0.8187450826121164
+    }
+  },
+  "macro_accuracy": 0.8708202202989771
+}
