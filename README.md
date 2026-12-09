@@ -163,8 +163,6 @@ sudo python3 scripts/sender.py \
 
 `--limit 0` sends all 20,336 test inputs.
 
-### Check Results and Stop
+### Results
 
 Terminal B reports agreement with Python model predictions and per-task accuracy against the task labels. Logs and results are saved under `results/`.
-
-After the test, press `Ctrl+C` in Terminal A to stop the switch.
