@@ -31,7 +31,7 @@ At a 10% TCAM budget, COMPACT achieves 87.08% classification accuracy, compared 
 COMPACT's TCAM budget is fixed at 10%. The same maximum depth is used for COMPACT and the two baselines at each depth.
 
 <p align="center">
-  <a href="figures/maximum_tree_depth.svg"><img src="figures/maximum_tree_depth.svg" alt="Classification accuracy and TCAM usage by maximum tree depth" width="850"></a>
+  <a href="figures/effect_of_maximum_tree_depth.svg"><img src="figures/effect_of_maximum_tree_depth.svg" alt="Classification accuracy and TCAM usage by maximum tree depth" width="850"></a>
 </p>
 
 ### Model Construction Time
