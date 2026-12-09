@@ -2,7 +2,7 @@
 
 ## Overview
 
-COMPACT selects which classification tasks share a decision tree under a TCAM budget without exhaustive model training. It estimates TCAM usage from reference trees, filters candidate sets by the budget, and ranks them using SHAP-based feature importance similarity. The selected trees are trained and their TCAM usage is checked using their leaf counts.
+COMPACT selects which classification tasks share a multi-output tree under a programmable switch's available TCAM budget. Trees trained separately for each task and jointly for all tasks serve as reference trees for TCAM estimation. COMPACT compares SHAP-based feature importance from the task-specific trees to favor sharing among tasks that rely on similar features. This enables task-cluster selection without exhaustive model training.
 
 <p align="center">
   <a href="figures/system_model.svg"><img src="figures/system_model.svg" alt="COMPACT system model" width="850"></a>
@@ -34,7 +34,7 @@ COMPACT's TCAM budget is fixed at 10%. All three schemes use the same maximum de
 
 ### Model Construction Time
 
-The table compares recorded controller-side component times. At a 10% budget, their sum is 92.21% lower for COMPACT than for exhaustive search.
+The table compares controller-side model construction time and its components. At a 10% TCAM budget, COMPACT reduces model construction time by 92.21% compared with exhaustive search.
 
 <p align="center">
   <a href="figures/model_construction_time.svg"><img src="figures/model_construction_time.svg" alt="Controller-side model construction time" width="1000"></a>
@@ -138,8 +138,6 @@ Leave this terminal running.
 awk 'NF && $1 !~ /^#/' commands/Hwimo_top030_proposed_commands.txt \
   | simple_switch_CLI --thrift-port 10090
 ```
-
-After inserting the rules, start the receiver:
 
 ```bash
 sudo python3 scripts/receiver.py \
