@@ -1359,13 +1359,7 @@ def commands_for_result(
         f"set_pred_{suffix}"
     )
 
-    lines = [
-        heading,
-        (
-            "# cluster "
-            f"{result['cluster_str']}"
-        ),
-    ]
+    lines = []
 
     for rule in result["rules"]:
         parameters = " ".join(
@@ -1384,8 +1378,6 @@ def commands_for_result(
             f"{parameters} "
             f"{int(rule['priority'])}"
         )
-
-    lines.append("")
 
     return lines
 
@@ -1470,10 +1462,10 @@ def main():
             feature_k=153, selection_name='top', model=context['models'][cluster], artifact_k=30))
     commands = root / 'commands' / 'Hwimo_top030_proposed_commands.txt'
     commands.parent.mkdir(parents=True, exist_ok=True)
-    command_lines = ['# COMPACT shared-153-bit rules; legacy program filename retained', '']
+    command_lines = []
     for result in results:
         command_lines.extend(commands_for_result(result, '# Proposed'))
-    commands.write_text('\n'.join(command_lines), encoding='utf-8')
+    commands.write_text('\n'.join(command_lines) + '\n', encoding='utf-8')
     summary = selector.selection_summary(context, args)
     summary.update(program='proposed', commands_file=str(commands),
                    clusters=[dict(cluster=r['cluster'], cluster_str=r['cluster_str'], model_dir=r['model_dir'],
@@ -1489,7 +1481,7 @@ def main():
         labels=labels, seed=args.seed, depth=args.depth, output_root=root / 'models' / 'low_030',
         feature_k=153, selection_name='low', model=context['models'][all_tasks], artifact_k=30)
     baseline_commands = root / 'commands' / 'Hwimo_low030_mtl_all_commands.txt'
-    baseline_commands.write_text('\n'.join(commands_for_result(baseline, '# MTL-all shared-153-bit baseline')),
+    baseline_commands.write_text('\n'.join(commands_for_result(baseline, '# MTL-all shared-153-bit baseline')) + '\n',
                                  encoding='utf-8')
     write_json(root / 'models' / 'low_030' / 'mtl_all_low_summary.json',
         dict(program='mtl_all', cluster=list(all_tasks), feature_selection='shared_153', feature_k=153,

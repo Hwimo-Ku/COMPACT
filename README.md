@@ -135,8 +135,7 @@ Leave this terminal running.
 ### Terminal B: Insert Rules and Start the Receiver
 
 ```bash
-awk 'NF && $1 !~ /^#/' commands/Hwimo_top030_proposed_commands.txt \
-  | simple_switch_CLI --thrift-port 10090
+simple_switch_CLI --thrift-port 10090 < commands/Hwimo_top030_proposed_commands.txt
 ```
 
 ```bash

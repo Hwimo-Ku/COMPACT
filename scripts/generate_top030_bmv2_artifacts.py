@@ -288,16 +288,13 @@ def write_commands(root: Path, program: str, clusters: List[ClusterArtifacts]) -
     out = root / "commands" / f"{program}_commands.txt"
     out.parent.mkdir(parents=True, exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
-        f.write(f"# BMv2 simple_switch_CLI commands for {program}\n\n")
         for c in clusters:
             table = f"MyIngress.tb_hwimo_tree_{c.suffix}"
             action = f"MyIngress.set_pred_{c.suffix}"
-            f.write(f"# {c.cluster}: tasks {c.tasks}, entries {len(c.rules)}\n")
             for r in c.rules:
                 match = f"{r['key_hex']}&&&{r['mask_hex']}"
                 params = " ".join(str(x) for x in r["params"])
                 f.write(f"table_add {table} {action} {match} => {params} {int(r['priority'])}\n")
-            f.write("\n")
     return out
 
 
